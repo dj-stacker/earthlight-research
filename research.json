@@ -1,0 +1,77 @@
+{
+ "licence": "CC BY 4.0",
+ "repo": "dj-stacker/earthlight-research",
+ "projects": [
+  {
+   "slug": "visible-sky",
+   "title": "Visible Sky",
+   "summary": "Zoom in on the real sky above your own place, night or day; what the eye can really see by daylight (the well myth); private location with VPN correction; star data, weather, satellites and licences.",
+   "rating": "everyone",
+   "date": "2026-12-15",
+   "files": [
+    {
+     "file": "00_outline.md",
+     "title": "Build outline"
+    },
+    {
+     "file": "01_catalogs_and_math.md",
+     "title": "Star data, libraries and the math"
+    },
+    {
+     "file": "02_apps_and_daytime_stars.md",
+     "title": "Daytime stars and existing sky software"
+    },
+    {
+     "file": "03_location_conditions_satellites.md",
+     "title": "Location, sky conditions and satellites"
+    }
+   ]
+  },
+  {
+   "slug": "globe",
+   "title": "The globe (Google Earth at the site)",
+   "summary": "Can Google Earth be put on a website, and what are the private, Canadian alternatives; \"zoom in on me\"; a hit list of places; travel notes with the location hidden by default; privacy law.",
+   "rating": "everyone",
+   "date": "2026-12-15",
+   "files": [
+    {
+     "file": "00_outline.md",
+     "title": "Build outline"
+    },
+    {
+     "file": "01_globe_options.md",
+     "title": "Globe options, Google's terms and the alternatives"
+    },
+    {
+     "file": "02_places_comments_privacy.md",
+     "title": "Places, comments, location privacy and law"
+    }
+   ]
+  },
+  {
+   "slug": "software-scout",
+   "title": "EarthLight Scout: a nightly software scout",
+   "summary": "A lawful nightly job that reads public news about new software, has Claude distil it, and drafts scripts for human review: the rules, the pipeline, the costs, the security, and what exists already.",
+   "rating": "everyone",
+   "date": "2026-12-15",
+   "files": [
+    {
+     "file": "00_outline.md",
+     "title": "Build outline"
+    },
+    {
+     "file": "01_law_terms_conduct.md",
+     "title": "The law, the terms and a code of conduct"
+    },
+    {
+     "file": "02_sources_and_pipeline.md",
+     "title": "Sources and the nightly pipeline"
+    },
+    {
+     "file": "03_prior_art_and_ideas.md",
+     "title": "Prior art, coding agents, risks and ideas"
+    }
+   ]
+  }
+ ]
+}
