@@ -5,6 +5,9 @@ Compiled by Claude on 15 Dec 2026 from three research reports written overnight:
 the nightly pipeline, costs, security) and `03_prior_art_and_ideas.md` (existing tools, coding agents, risks seen in the
 wild, watch lists, ideas). Every fact below has its source there. Research only, not legal advice. Nothing was built.
 
+> **Revised 15 Dec 2026:** the site's own spending is capped at US$10 a month, and members' scouts run on their own
+> Anthropic keys. See `04_budget_plan.md`, which replaces the cost (section 4) and the order (section 6) below.
+
 ## 1. What it is, in one paragraph
 
 A nightly job reads public news about software: GitHub activity, Hacker News, arXiv, release feeds, and security

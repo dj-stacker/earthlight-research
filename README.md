@@ -37,6 +37,7 @@ Published 2026-12-15.
 - [The law, the terms and a code of conduct](software-scout/01_law_terms_conduct.md)
 - [Sources and the nightly pipeline](software-scout/02_sources_and_pipeline.md)
 - [Prior art, coding agents, risks and ideas](software-scout/03_prior_art_and_ideas.md)
+- [Revised plan: under US$10 a month, member scouts](software-scout/04_budget_plan.md)
 
 ## Licence
 
